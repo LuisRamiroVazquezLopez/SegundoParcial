@@ -1,0 +1,358 @@
+/* =========================================================
+   VARIABLES GLOBALES
+   ========================================================= */
+:root {
+  --bg: #f2f7ff;
+  --bg-card: #ffffff;
+  --text: #0b1220;
+  --muted: #51607a;
+
+  /* Paleta principal */
+  --primary: #1e3a8a;      /* Azul oscuro */
+  --primary-600: #1d4ed8;  /* Azul principal */
+  --primary-500: #2563eb;  /* Acento */
+  --primary-400: #60a5fa;  /* Claro */
+
+  --border: #cfe3ff;
+}
+
+/* =========================================================
+   ESTILO GENERAL DEL SITIO
+   ========================================================= */
+body {
+  margin: 0;
+  font-family: Arial, system-ui, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.user-name {
+  color: #eaf2ff;
+  font-weight: 600;
+  margin-right: 0.7rem;
+  font-size: 1rem;
+}
+
+/* =========================================================
+   NAVBAR (ENCABEZADO)
+   ========================================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--primary-600) 100%);
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+
+.nav-logo {
+  font-weight: 800;
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  letter-spacing: 0.3px;
+}
+
+.nav-link {
+  color: #eaf2ff;
+  text-decoration: none;
+  padding: 0.35rem 0.8rem;
+  border-radius: 6px;
+  transition: background .15s, color .15s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: rgba(255, 255, 255, .14);
+  color: #fff;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.icon-btn {
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(255, 255, 255, .18);
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #fff;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+  transition: all .15s;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, .18);
+}
+
+/* =========================================================
+   CONTENIDO PRINCIPAL
+   ========================================================= */
+main {
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(30, 58, 138, .10);
+  border: 1px solid var(--border);
+}
+
+/* ------------------- HERO ------------------- */
+.hero {
+  background: linear-gradient(160deg, var(--primary-600) 0%, var(--primary-500) 60%, var(--primary-400) 100%);
+  color: #fff;
+  padding: 40px 24px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 14px;
+}
+
+/* ------------------- FEATURES ------------------- */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.features div {
+  background: #f9fbff;
+  border: 1px solid var(--border);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* ------------------- CTA ------------------- */
+.cta {
+  margin-top: 24px;
+  background: #eef4ff;
+  border: 1px solid var(--border);
+  padding: 24px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+/* ------------------- GRID GENERAL ------------------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card .muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.card .actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* =========================================================
+   BOTONES
+   ========================================================= */
+.btn {
+  background: var(--primary-500);
+  color: #fff;
+  border: 0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, .25);
+  transition: transform .05s ease, background .15s;
+}
+
+.btn:hover {
+  background: var(--primary-600);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn.secondary {
+  background: var(--primary);
+  box-shadow: 0 2px 8px rgba(30, 58, 138, .25);
+}
+
+.btn:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* =========================================================
+   FORMULARIOS
+   ========================================================= */
+.contact-form {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #fbfdff;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, .35);
+  border-color: var(--primary-400);
+}
+
+/* =========================================================
+   PIE DE PÁGINA (FOOTER)
+   ========================================================= */
+.site-footer {
+  padding: 18px;
+  background: #e9f1ff;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  margin-top: 40px;
+  color: #0b2a6b;
+}
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: auto;
+  background: rgba(2, 6, 23, .45);
+}
+
+.modal-content {
+  background: #ffffff;
+  margin: 7% auto;
+  padding: 2rem 2rem 1.5rem 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 360px;
+  position: relative;
+  box-shadow: 0 12px 28px rgba(2, 6, 23, .25);
+  border: 1px solid var(--border);
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.4rem;
+  color: #6b7aa6;
+  cursor: pointer;
+  transition: color .15s;
+}
+
+.close:hover {
+  color: #1e3a8a;
+}
+
+/* ------------------- FORMULARIO LOGIN ------------------- */
+#formLogin {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+#formLogin input[type="text"],
+#formLogin input[type="password"] {
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #fbfdff;
+}
+
+#formLogin button {
+  background: var(--primary-500);
+  color: #fff;
+  border: none;
+  padding: 0.65rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+#formLogin button:hover {
+  background: var(--primary-600);
+}
+
+/* =========================================================
+   EXAMEN
+   ========================================================= */
+.exam-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.question {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--bg-card);
+}
+
+.question h4 {
+  margin: 0 0 8px;
+  color: #0b2a6b;
+}
+
+.exam-actions {
+  margin-top: 10px;
+}
+
+.exam-meta {
+  color: #1e40af;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificados Computologos - Inicio</title>
+  <link rel="icon" href="http://localhost:3000/assets/logo.png" />
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://kit.fontawesome.com/d65fd78639.js" crossorigin="anonymous"></script>
+  <script defer src="js/api.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="http://localhost:3000/assets/logo.png" alt="Certificaciones Computologos" class="logo" />
+      <a href="index.html" class="nav-logo">Certificados Computologos</a>
+      <a href="index.html" class="nav-link active">Inicio</a>
+      <a href="certificaciones.html" class="nav-link">Certificaciones</a>
+      <a href="contacto.html" class="nav-link">Contacto</a>
+      <a href="nosotros.html" class="nav-link">Nosotros</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login"><span class="login-icon">🔒</span></button>
+      <button id="logoutBtn" class="icon-btn" title="Logout" style="display:none;"><span class="logout-icon">🚪</span></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      
+      <h2>Certifica tu talento, programa tu éxito.</h2>
+      <p>Demuestra tus habilidades técnicas con exámenes prácticos y obtén un certificado oficial.</p>
+      <a class="btn" href="certificaciones.html">Ver certificaciones</a>
+    </section>
+    <section class="features">
+      <div>
+        <h3>Exámenes reales</h3>
+        <p>Preguntas diseñadas para evaluar conocimientos clave del mundo laboral.</p>
+      </div>
+      <div>
+        <h3>Variedad de lenguajes</h3>
+        <p>Certifícate en JavaScript, Python, Node.JS y más.</p>
+      </div>
+      <div>
+        <h3>Certificados inmediatos</h3>
+        <p>Al acabar tu examen, recibirás tu certificado de inmediato.</p>
+      </div>
+    </section>
+    <section class="cta">
+      <h3>¿Listo para empezar?</h3>
+      <p>Crea tu sesión con una cuenta pre-registrada y realiza tu certificación.</p>
+      <a class="btn" href="certificaciones.html">Comenzar</a>
+    </section>
+  </main>
+
+ <footer class="site-footer">
+  <p>© 2025 Certificados Computólogos. Todos los derechos reservados.</p>
+  <a href="https://x.com/LuisVazque77028" target="_blank" class="social-icon">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+</footer>
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Iniciar Sesión</h2>
+      <form id="formLogin">
+        <input type="text" id="login" placeholder="Usuario (cuenta)" required>
+        <input type="password" id="password" placeholder="Contraseña" required>
+        <button type="submit">Entrar</button>
+      </form>
+      <p class="hint">Usuarios: user1/pass1 ... user6/pass6</p>
+    </div>
+  </div>
+</body>
+</html>
